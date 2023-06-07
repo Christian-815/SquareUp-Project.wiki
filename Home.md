@@ -1,1 +1,1 @@
-Welcome to the API-Project wiki!
+Welcome SquareUp's homepage wiki!
